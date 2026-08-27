@@ -1,0 +1,7 @@
+CREATE TABLE vagas (
+    id SERIAL PRIMARY KEY,
+    titulo VARCHAR(255) NOT NULL,
+    empresa VARCHAR(255),
+    link TEXT UNIQUE NOT NULL,
+    data_coleta TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
